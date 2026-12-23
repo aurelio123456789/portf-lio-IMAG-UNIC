@@ -118,8 +118,8 @@ cd portfolio-IMAG-UNIC
 
 <div align="center">
 
-![Estatísticas](https://github-stats-extended.vercel.app/api?username=aurelio123456789&show_icons=true&theme=tokyonight&locale=pt-br)
-![Linguagens](https://github-stats-extended.vercel.app/api/top-langs/?username=aurelio123456789&layout=compact&theme=tokyonight&locale=pt-br)
+![Estatísticas](https://github-stats-extended.vercel.app/api?username=aurelio123456789&show_icons=true&include_all_commits=true&theme=tokyonight&locale=pt-br&v=2)
+![Linguagens](https://github-stats-extended.vercel.app/api/top-langs/?username=aurelio123456789&layout=compact&theme=tokyonight&locale=pt-br&v=2)
 
 </div>
 
