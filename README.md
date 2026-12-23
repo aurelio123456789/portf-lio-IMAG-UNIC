@@ -1,4 +1,6 @@
+🇦🇴 Português | [🇬🇧 English](README.en.md)
 <div align="center">
+  
 
 # Portfólio Académico & Técnico
 
