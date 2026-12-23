@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aurélio JC | Portfólio</title>
+  <style>
+    :root { --fundo:#f6f8fb; --cartao:#fff; --texto:#1c2533; --cor:#0a66c2; }
+    @media (prefers-color-scheme: dark) {
+      :root { --fundo:#0f1420; --cartao:#1a2233; --texto:#e6ebf2; --cor:#6cb2ff; }
+    }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { font-family:system-ui, sans-serif; background:var(--fundo); color:var(--texto); line-height:1.6; }
+    nav { display:flex; justify-content:center; gap:20px; padding:16px; }
+    a { color:var(--cor); text-decoration:none; font-weight:600; }
+    header { text-align:center; padding:60px 20px; }
+    h1 { font-size:2.2rem; }
+    section { max-width:900px; margin:0 auto; padding:30px 20px; }
+    h2 { margin-bottom:16px; }
+    .grelha { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:16px; }
+    .cartao { background:var(--cartao); border-radius:12px; padding:20px; box-shadow:0 2px 10px #0002; }
+    footer { text-align:center; padding:30px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#formacao">Formação</a>
+    <a href="#projetos">Projetos</a>
+  </nav>
+
+  <header>
+    <h1>João Aurélio Chinjoco</h1>
+    <p>Estudante de Engenharia Informática · Cuito, Bié, Angola</p>
+    <p><a href="https://github.com/aurelio123456789">Ver o meu GitHub →</a></p>
+  </header>
+
+  <section id="sobre">
+    <h2>Sobre mim</h2>
+    <p>Junto a visão de gestão e negócio ao desenvolvimento de software, para transformar problemas reais em soluções organizadas.</p>
+  </section>
+
+  <section id="formacao">
+    <h2>Formação</h2>
+    <div class="grelha">
+      <div class="cartao"><h3>Engenharia Informática</h3><p>UNIC · Em curso</p></div>
+      <div class="cartao"><h3>Informática de Gestão</h3><p>IMAG-Cuito · Concluído</p></div>
+    </div>
+  </section>
+
+  <section id="projetos">
+    <h2>Projetos</h2>
+    <div class="grelha">
+      <div class="cartao">
+        <h3>Gestão de Stock</h3><p>Java · produtos e validade</p>
+        <a href="https://github.com/aurelio123456789/portfolio-IMAG-UNIC/tree/main/imag-gestao-stock-java">Ver código</a>
+      </div>
+      <div class="cartao">
+        <h3>Base de Dados de Vendas</h3><p>MySQL · triggers e procedures</p>
+        <a href="https://github.com/aurelio123456789/portfolio-IMAG-UNIC/tree/main/imag-vendas-mysql">Ver código</a>
+      </div>
+      <div class="cartao">
+        <h3>Controlo de Funcionários</h3><p>Java · interface gráfica</p>
+        <a href="https://github.com/aurelio123456789/portfolio-IMAG-UNIC/tree/main/unic-rh-java-gui">Ver código</a>
+      </div>
+      <div class="cartao">
+        <h3>IA Local</h3><p>Python · Ollama e Llama 3</p>
+        <a href="https://github.com/aurelio123456789/portfolio-IMAG-UNIC/tree/main/unic-ia-local-python">Ver código</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>© 2026 Aurélio JC</footer>
+</body>
+</html>
