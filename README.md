@@ -89,3 +89,8 @@ portfolio-IMAG-UNIC/
 ├── unic-rh-java-gui/          # Controlo de funcionários com interface gráfica (Java)
 ├── unic-ia-local-python/      # Experimentos com Ollama e Python
 └── unic-redes-virtualizacao/  # Notas práticas de redes e hipervisores
+## 📊 As minhas estatísticas
+
+![Estatísticas](https://github-stats-extended.vercel.app/api?username=aurelio123456789&show_icons=true&theme=tokyonight&locale=pt-br)
+
+![Linguagens](https://github-stats-extended.vercel.app/api/top-langs/?username=aurelio123456789&layout=compact&theme=tokyonight&locale=pt-br)
